@@ -1,0 +1,834 @@
+{
+  "data": [
+    {
+      "contact_id": "6d7db0fa-ce57-464d-b65d-5f08e387b7b2",
+      "name": "Robert Z.",
+      "role": "Chief Executive Officer & Senior Advisor",
+      "location": "\u2014",
+      "seniority": "C-Suite",
+      "allocator": "St Germain Conseil",
+      "allocatorType": "Venture Capital",
+      "investorTypes": [
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Deep Tech"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Series B"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "5baf3a31-146c-432f-bc20-7f4c830c3d41",
+      "name": "Todd Y.",
+      "role": "Chief Financial Officer",
+      "location": "\u2014",
+      "seniority": "C-Suite",
+      "allocator": "Conservice",
+      "allocatorType": "Private Equity",
+      "investorTypes": [
+        "Private Equity"
+      ],
+      "sectors": [
+        "Logistics",
+        "SaaS"
+      ],
+      "stages": [],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "48cdf601-a971-489e-85c7-be68a625c718",
+      "name": "Wei Z.",
+      "role": "Portfolio Manager",
+      "location": "United States",
+      "seniority": "Manager",
+      "allocator": "Five Dimensions Energy",
+      "allocatorType": "Venture Capital, Hedge Fund",
+      "investorTypes": [
+        "Venture Capital",
+        "Hedge Fund"
+      ],
+      "sectors": [
+        "Logistics"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Series B"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "6044e258-c460-4069-b17b-23319cfe0f59",
+      "name": "Abbott C.",
+      "role": "Founder and Managing Member",
+      "location": "\u2014",
+      "seniority": "Founder",
+      "allocator": "Driver Management Company",
+      "allocatorType": "Private Equity",
+      "investorTypes": [
+        "Private Equity"
+      ],
+      "sectors": [
+        "Deep Tech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "5332b452-fb11-4202-a210-937937a6255b",
+      "name": "Melissa M.",
+      "role": "Growth Marketing Lead, Global / Geo Expansion",
+      "location": "San Francisco, United States",
+      "seniority": "Senior",
+      "allocator": "The Community Fund",
+      "allocatorType": "Angel Investor, Venture Capital",
+      "investorTypes": [
+        "Angel Investor",
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Artificial Intelligence",
+        "FinTech",
+        "Financial Services",
+        "InsurTech",
+        "Climate Tech",
+        "EdTech",
+        "Mobility",
+        "Media & Entertainment",
+        "E-Commerce",
+        "SaaS",
+        "HR Tech",
+        "Telecommunications",
+        "Consumer / Retail",
+        "Marketplaces",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Series A",
+        "Pre-Seed",
+        "Early Stage Venture"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": "https://avatars.thornfield.ai/contact-headshots/5332b452-fb11-4202-a210-937937a6255b.jpg",
+      "isRevealed": false
+    },
+    {
+      "contact_id": "f31ad7fd-af63-4b8e-b212-6d134805381f",
+      "name": "Paul B.",
+      "role": "Chief Financial Officer",
+      "location": "Utah, United States",
+      "seniority": "C-Suite",
+      "allocator": "Zions Bancorporation (NAS: ZION)",
+      "allocatorType": "Corporate Venture Capital, Private Equity",
+      "investorTypes": [
+        "Corporate Venture Capital",
+        "Private Equity"
+      ],
+      "sectors": [
+        "FinTech",
+        "Agriculture & Food",
+        "PropTech"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "53419ff8-907d-4580-83b7-633b69fe311d",
+      "name": "Chip M.",
+      "role": "Managing Director",
+      "location": "New York, United States",
+      "seniority": "Partner",
+      "allocator": "Stone Point Capital",
+      "allocatorType": "Private Equity, Venture Capital",
+      "investorTypes": [
+        "Private Equity",
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Logistics",
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Social Impact",
+        "InsurTech",
+        "Mobility",
+        "Media & Entertainment",
+        "SaaS",
+        "HR Tech",
+        "PropTech",
+        "Technology",
+        "HealthTech"
+      ],
+      "stages": [
+        "Buyout"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "aaf07108-18b1-401e-a85c-249781ef52d1",
+      "name": "Elena N.",
+      "role": "Partner",
+      "location": "United States",
+      "seniority": "Partner",
+      "allocator": "Enter Capital",
+      "allocatorType": "Private Equity, Family Office (Multi)",
+      "investorTypes": [
+        "Private Equity",
+        "Family Office (Multi)"
+      ],
+      "sectors": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "FinTech",
+        "Media & Entertainment",
+        "SaaS",
+        "Telecommunications",
+        "Technology"
+      ],
+      "stages": [
+        "Growth",
+        "Buyout"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "71caac77-31b4-46a0-9b58-0adbf08a0187",
+      "name": "Simon S.",
+      "role": "Founder & Principal",
+      "location": "United States",
+      "seniority": "Founder",
+      "allocator": "Pacific Waterfront Partners",
+      "allocatorType": "Venture Capital",
+      "investorTypes": [
+        "Venture Capital"
+      ],
+      "sectors": [
+        "PropTech"
+      ],
+      "stages": [
+        "Pre-Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "df6aa31a-1cb1-4841-8ffe-2c1438787207",
+      "name": "Gabriela H.",
+      "role": "Angel Investor",
+      "location": "New York, United States",
+      "seniority": "Investor",
+      "allocator": "\u2014",
+      "allocatorType": "Angel Investor",
+      "investorTypes": [
+        "Angel Investor"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "Artificial Intelligence",
+        "Agriculture & Food",
+        "Climate Tech",
+        "E-Commerce",
+        "Consumer / Retail",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": "https://avatars.thornfield.ai/contact-headshots/df6aa31a-1cb1-4841-8ffe-2c1438787207.jpg",
+      "isRevealed": false
+    },
+    {
+      "contact_id": "77bf1e59-a669-4f53-92f0-780203f49c58",
+      "name": "Andi L.",
+      "role": "Founder & CEO",
+      "location": "United States",
+      "seniority": "C-Suite",
+      "allocator": "Hummingbird Marketing Services",
+      "allocatorType": "Angel Investor, Family Office (Multi)",
+      "investorTypes": [
+        "Angel Investor",
+        "Family Office (Multi)"
+      ],
+      "sectors": [
+        "SaaS"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "e8f3e698-91df-49eb-bc11-100143bec18d",
+      "name": "Melanie H.",
+      "role": "Investor; VC|Managing Partner & Investment Director|Managing Partner",
+      "location": "England, United Kingdom",
+      "seniority": "Partner",
+      "allocator": "Bethnal Green Ventures",
+      "allocatorType": "Accelerator / Incubator, Private Equity",
+      "investorTypes": [
+        "Accelerator / Incubator",
+        "Private Equity",
+        "Angel Investor",
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "Real Estate & Construction",
+        "Energy & Utilities",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Social Impact",
+        "Agriculture & Food",
+        "Materials & Chemicals",
+        "Financial Services",
+        "Healthcare & Life Sciences",
+        "Aerospace & Defense",
+        "Climate Tech",
+        "IoT",
+        "EdTech",
+        "Mobility",
+        "Media & Entertainment",
+        "E-Commerce",
+        "SaaS",
+        "Biotech",
+        "Infrastructure & Transport",
+        "PropTech",
+        "Telecommunications",
+        "Consumer / Retail",
+        "Business Services",
+        "Marketplaces",
+        "ESG / Impact",
+        "Technology",
+        "HealthTech"
+      ],
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series D",
+        "Series C",
+        "Pre-Seed",
+        "Series B",
+        "Series E+"
+      ],
+      "contactCountry": "United Kingdom",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "Available",
+      "headshotUrl": "https://avatars.thornfield.ai/contact-headshots/e8f3e698-91df-49eb-bc11-100143bec18d.jpg",
+      "isRevealed": false
+    },
+    {
+      "contact_id": "90289ecd-5986-4c30-827c-3f4ac855b20c",
+      "name": "Alex F.",
+      "role": "General Partner",
+      "location": "Amsterdam, Netherlands",
+      "seniority": "Partner",
+      "allocator": "Two Hop Ventures",
+      "allocatorType": "Private Equity, Angel Investor",
+      "investorTypes": [
+        "Private Equity",
+        "Angel Investor",
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Blockchain & Crypto",
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Financial Services",
+        "InsurTech",
+        "Media & Entertainment",
+        "SaaS",
+        "Consumer / Retail",
+        "Business Services",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Series A",
+        "Series B",
+        "Early Stage Venture",
+        "Late Stage Venture"
+      ],
+      "contactCountry": "Netherlands",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": "https://avatars.thornfield.ai/contact-headshots/90289ecd-5986-4c30-827c-3f4ac855b20c.jpg",
+      "isRevealed": false
+    },
+    {
+      "contact_id": "4dcd9a79-3b00-403e-a096-c9d656f5ec48",
+      "name": "Timo R.",
+      "role": "Mr.",
+      "location": "\u2014",
+      "seniority": "Other",
+      "allocator": "United Bankers Asset Management",
+      "allocatorType": "Asset Manager",
+      "investorTypes": [
+        "Asset Manager"
+      ],
+      "sectors": [
+        "Real Estate & Construction",
+        "Infrastructure & Transport",
+        "ESG / Impact",
+        "Generalist"
+      ],
+      "stages": [
+        "All Stages"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "9fab776f-044b-46f3-a58d-f290be62d8d9",
+      "name": "Kevin C.",
+      "role": "Mentor",
+      "location": "Dubai, United Arab Emirates",
+      "seniority": "Other",
+      "allocator": "Hotel Data Cloud",
+      "allocatorType": "Angel Investor, Venture Capital",
+      "investorTypes": [
+        "Angel Investor",
+        "Venture Capital",
+        "Private Equity"
+      ],
+      "sectors": [
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Social Impact",
+        "Healthcare & Life Sciences",
+        "Mobility",
+        "Media & Entertainment",
+        "SaaS",
+        "Consumer / Retail",
+        "Robotics",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "United Arab Emirates",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "8f151d56-3870-415d-a8e5-83c9c1e61c28",
+      "name": "Sonny G.",
+      "role": "Chief Executive Officer",
+      "location": "Washington, United States",
+      "seniority": "C-Suite",
+      "allocator": "\u2014",
+      "allocatorType": "Angel Investor, Private Equity",
+      "investorTypes": [
+        "Angel Investor",
+        "Private Equity"
+      ],
+      "sectors": [
+        "FinTech",
+        "E-Commerce",
+        "SaaS",
+        "Consumer / Retail",
+        "Business Services"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "24da0af6-558e-4066-896f-ecf3b8879f48",
+      "name": "Gillian H.",
+      "role": "Chief Legal Officer",
+      "location": "United Kingdom",
+      "seniority": "C-Suite",
+      "allocator": "BT Pension Scheme",
+      "allocatorType": "Fund of Funds, Pension Fund (Private)",
+      "investorTypes": [
+        "Fund of Funds",
+        "Pension Fund (Private)"
+      ],
+      "sectors": [
+        "Real Estate & Construction",
+        "Healthcare & Life Sciences",
+        "Technology",
+        "HealthTech"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Pre-Seed",
+        "Buyout",
+        "Secondaries"
+      ],
+      "contactCountry": "United Kingdom",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "74f289f5-332a-4747-87db-a9b805278bdc",
+      "name": "Austin H.",
+      "role": "Principal",
+      "location": "Boynton Beach, United States",
+      "seniority": "Senior",
+      "allocator": "\u2014",
+      "allocatorType": "Angel Investor",
+      "investorTypes": [
+        "Angel Investor"
+      ],
+      "sectors": [
+        "Blockchain & Crypto",
+        "Artificial Intelligence",
+        "FinTech",
+        "Financial Services",
+        "Healthcare & Life Sciences",
+        "IoT",
+        "Mobility",
+        "Media & Entertainment",
+        "E-Commerce",
+        "SaaS",
+        "Biotech",
+        "Consumer / Retail",
+        "Technology",
+        "HealthTech"
+      ],
+      "stages": [
+        "Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "43446241-d879-4295-bd9f-2c2bf40286a2",
+      "name": "Rafal M.",
+      "role": "Co-Founder & Partner",
+      "location": "\u2014",
+      "seniority": "Partner",
+      "allocator": "EEC Ventures",
+      "allocatorType": "Private Equity, Corporate Venture Capital",
+      "investorTypes": [
+        "Private Equity",
+        "Corporate Venture Capital",
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "Energy & Utilities",
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Deep Tech",
+        "Financial Services",
+        "Materials & Chemicals",
+        "Climate Tech",
+        "SaaS",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Series B",
+        "Early Stage Venture",
+        "Late Stage Venture"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": "https://avatars.thornfield.ai/contact-headshots/43446241-d879-4295-bd9f-2c2bf40286a2.jpg",
+      "isRevealed": false
+    },
+    {
+      "contact_id": "b0c974d9-5f0f-42a3-bd69-543c25f87a78",
+      "name": "Moneka P.",
+      "role": "Executive Assistant to Chief Financial Officer",
+      "location": "Lehi, United States",
+      "seniority": "C-Suite",
+      "allocator": "Sorenson Capital",
+      "allocatorType": "Venture Capital, Private Equity",
+      "investorTypes": [
+        "Venture Capital",
+        "Private Equity",
+        "Growth / Expansion",
+        "Angel Investor",
+        "Family Office (Multi)"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "Real Estate & Construction",
+        "Energy & Utilities",
+        "Developer Tools",
+        "Logistics",
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Social Impact",
+        "Agriculture & Food",
+        "Space Tech",
+        "Financial Services",
+        "Materials & Chemicals",
+        "Healthcare & Life Sciences",
+        "Aerospace & Defense",
+        "Climate Tech",
+        "Mobility",
+        "Media & Entertainment",
+        "SaaS",
+        "Biotech",
+        "Infrastructure & Transport",
+        "HR Tech",
+        "Telecommunications",
+        "Consumer / Retail",
+        "Cybersecurity",
+        "Business Services",
+        "ESG / Impact",
+        "Technology",
+        "HealthTech"
+      ],
+      "stages": [
+        "Seed",
+        "Growth",
+        "Series A",
+        "Series D",
+        "Pre-Seed",
+        "Series C",
+        "Series B",
+        "Series E+"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "6918f70c-4318-48c3-b09d-ed9174377812",
+      "name": "Stephen S.",
+      "role": "Advisor to the CEO",
+      "location": "United States",
+      "seniority": "C-Suite",
+      "allocator": "BMC Software",
+      "allocatorType": "Private Equity, Angel Investor",
+      "investorTypes": [
+        "Private Equity",
+        "Angel Investor"
+      ],
+      "sectors": [
+        "Artificial Intelligence",
+        "Deep Tech",
+        "FinTech",
+        "Financial Services",
+        "RegTech",
+        "Mobility",
+        "SaaS",
+        "Consumer / Retail",
+        "Technology"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "United States",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "88e7eecc-d190-46b9-aad0-f65066a76a39",
+      "name": "Giancarlo P.",
+      "role": "Global Head of IT HR",
+      "location": "Switzerland",
+      "seniority": "Director",
+      "allocator": "\u2014",
+      "allocatorType": "Angel Investor",
+      "investorTypes": [
+        "Angel Investor"
+      ],
+      "sectors": [
+        "Climate Tech",
+        "Mobility",
+        "SaaS",
+        "Consumer / Retail"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "Switzerland",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "Available",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "896d55af-a8f1-45df-aecb-6daccc38f99a",
+      "name": "Norman H.",
+      "role": "Founder & President",
+      "location": "\u2014",
+      "seniority": "C-Suite",
+      "allocator": "Windward Life Care",
+      "allocatorType": "Corporate Venture Capital",
+      "investorTypes": [
+        "Corporate Venture Capital"
+      ],
+      "sectors": [
+        "HealthTech"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "Available",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "173a0877-604e-4f5c-9e25-c19489334462",
+      "name": "Ulf R.",
+      "role": "Angel Investor",
+      "location": "Sweden",
+      "seniority": "Investor",
+      "allocator": "\u2014",
+      "allocatorType": "Angel Investor",
+      "investorTypes": [
+        "Angel Investor"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "MedTech",
+        "Healthcare & Life Sciences",
+        "Biotech"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "Sweden",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    },
+    {
+      "contact_id": "c9867f13-10ac-4aaa-8a7a-abd78f1d065c",
+      "name": "Michael B.",
+      "role": "Managing Partner",
+      "location": "\u2014",
+      "seniority": "Partner",
+      "allocator": "The Emprise Group",
+      "allocatorType": "Venture Capital",
+      "investorTypes": [
+        "Venture Capital"
+      ],
+      "sectors": [
+        "Industrials & Manufacturing",
+        "Consumer / Retail",
+        "Generalist"
+      ],
+      "stages": [
+        "Seed",
+        "Pre-Seed"
+      ],
+      "contactCountry": "\u2014",
+      "email": "Available",
+      "phone": "\u2014",
+      "linkedin": "\u2014",
+      "headshotUrl": null,
+      "isRevealed": false
+    }
+  ],
+  "total": 296213
+}
